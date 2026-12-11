@@ -2,7 +2,7 @@
 Materials Science & Engineering graduate building local-first RAG pipelines, multi-agent orchestration runtimes, serverless AI workflows, and LLM evaluation/safety tooling.
 
 📍 Izmir, Turkey *(Hybrid in Izmir · Remote · Open to Relocate)*
-🔗 [LinkedIn](https://www.linkedin.com/in/utku-sahin-696397210) · 🤗 [Hugging Face (`0xkaiken`)](https://huggingface.co/0xkaiken) · ✉️ [utku1551@gmail.com](mailto:utku1551@gmail.com)
+🔗 [LinkedIn](https://www.linkedin.com/in/utku-sahin-696397210) · 🤗 [Hugging Face (`0xkaiken`)](https://huggingface.co/0xkaiken) ·
 
 ---
 
