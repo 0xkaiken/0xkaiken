@@ -1,8 +1,7 @@
-# Hi, I'm Utku Şahin (`0xkaiken`)
-Materials Science & Engineering graduate building local-first RAG pipelines, multi-agent orchestration runtimes, serverless AI workflows, and LLM evaluation/safety tooling.
+# Hi, I'm Utku (`0xkaiken`)
+Materials Science & Engineer, building local-first RAG pipelines, multi-agent orchestration runtimes, serverless AI workflows, and LLM evaluation/safety tooling.
 
-📍 Izmir, Turkey *(Hybrid in Izmir · Remote · Open to Relocate)*
-🔗 [LinkedIn](https://www.linkedin.com/in/utku-sahin-696397210) · 🤗 [Hugging Face (`0xkaiken`)](https://huggingface.co/0xkaiken) ·
+🤗 [Hugging Face (`0xkaiken`)](https://huggingface.co/0xkaiken) ·
 
 ---
 
